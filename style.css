@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box; /*tamanho da caixa*/
+    margin:0%;/*espacamento externo*/
+    padding: 0%;/*margem interna*/
+}
+#hii{
+    color: blueviolet;
+    font-size: 300px;
+    background-color: gray;
+}
+#hiii{
+    color: crimson;
+    font-size: 200px;
+    background-color: black;
+    margin-top: 0%;/*margem da parte de cima*/
+    margin-bottom: 300px; /*MARGEM DA PARTE DE BAIXO*/
+    padding: 400px; /*posicao, move a borda do paragrafo nos quATRO LADOS*/
+    border: solid 11px; /*borda pro paragrafo*/
+ }
